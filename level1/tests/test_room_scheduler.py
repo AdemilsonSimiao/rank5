@@ -1,0 +1,2 @@
+print(py_room_scheduler([[0, 30], [5, 10], [15, 20]]))  # Expected: {"rooms_needed": 2, "room_assignments": {0: [[0, 30]], 1: [[5, 10], [15, 20]]}}
+print(py_room_scheduler([]))  # Expected: {"rooms_needed": 0, "room_assignments": {}}
